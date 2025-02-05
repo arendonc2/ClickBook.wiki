@@ -2,7 +2,7 @@
 
 # Deliverables
  
-1. [Deliverable 1: Project definition and Software Requirements Specification](https://chatgpt.com/)
+1. [Deliverable 1: Project definition and Software Requirements Specification]()
 2. [Deliverable 2: Solution design and Functionality preview]()
 3. [Deliverable 3: MVP]()
 4. [Deliverable 4: MVP + Documentation]()
@@ -11,32 +11,31 @@
  
 ## 1. Weekly meetings
  
-   1. [Weekly 1: 2024-01-30](Weekly_01)
-   2. [Weekly 2: 2024-02-07](Weekly_02)
-   3. [Weekly 3: 2024-02-12](Weekly_03)
-   4. [Weekly 4: 2024-02-22](Weekly_04)
-   5. [Weekly 5: 2024-02-27](Weekly_05)
-   6. [Weekly 6: 2024-03-05](Weekly_06)
-   7. [Weekly 7: 2024-03-11](Weekly_07)
-   8. [Weekly 8: 2024-03-19](Weekly_08)
-   9. [Weekly 9: 2024-04-04](Weekly_09)
-   10. [Weekly 10: 2024-04-11](Weekly_10)
-   11. [Weekly 11: 2024-04-16](Weekly_11)
-   12. [Weekly 12: 2024-04-23](Weekly_12)
-   13. [Weekly 13: 2024-05-02](Weekly_13)
-   14. [Weekly 14: 2024-05-07](Weekly_14)
-   15. [Weekly 15: 2024-05-14](Weekly_15)
+   1. [Weekly 1: 2024-01-30]()
+   2. [Weekly 2: 2024-02-07]()
+   3. [Weekly 3: 2024-02-12]()
+   4. [Weekly 4: 2024-02-22]()
+   5. [Weekly 5: 2024-02-27]()
+   6. [Weekly 6: 2024-03-05]()
+   7. [Weekly 7: 2024-03-11]()
+   8. [Weekly 8: 2024-03-19]()
+   9. [Weekly 9: 2024-04-04]()
+   10. [Weekly 10: 2024-04-11]()
+   11. [Weekly 11: 2024-04-16]()
+   12. [Weekly 12: 2024-04-23]()
+   13. [Weekly 13: 2024-05-02]()
+   14. [Weekly 14: 2024-05-07]()
+   15. [Weekly 15: 2024-05-14]()
  
 ## 2. Retrospective
  
    1. [Retrospective 1](#)
-   2. [Retrospective 2](Retrospective_2)
-   3. [Retrospective 3](Retrospective_3)
-   4. [Retrospective 4](Retrospective_4)
+   2. [Retrospective 2]()
+   3. [Retrospective 3]()
+   4. [Retrospective 4]()
 
 ## 2. Activities
 
-   1. [Product vision](ProductVision.md)
-   2. [ER-Diagram](https://drive.google.com/file/d/1kLaJ5uNrGeYnCafCoEEBimCrT_RB4lqR/view?usp=sharing)
-   3. [HighLevel-Diagram](https://drive.google.com/file/d/1-56O3RUh-CtQ77VTUyGGURzoWfnAQyDc/view?usp=sharing)
-   4. [Identidad de marca](IdentidadMarca)
+   1. [Product vision](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EQkZgbr66pJArq5k-Hmf2OkB2alsOAAMavEbA8KwRxfvaA?e=u37DRX)
+   2. [Product vision board](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUjEkf4-cT9NmX7k_Z-f4rsB6e5KX5EaDoOu7-FM44wazQ?e=RAqIFW)
+   3. [Modelo de dominio](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EUD13mGORbtDg5XVN7AJp3ABR0IWdjIhHjRLGYnKy7WqrQ?e=mYfLgm)
