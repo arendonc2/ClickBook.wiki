@@ -60,6 +60,100 @@ ClickBook don’t require special hardware, just an update browser
 
 AI Artificial Intelligent 
 
+#3. Specific requirements  
+
+##3.1 External interfaces  
+
+  
+
+Initially, the following external integrations are planned for ClickBook, which are aimed at allowing the user interested in a specific reading section to make the best decision based on his or her tastes and thus discover books that he or she would never have considered reading.  
+
+  
+
+OpenAI API: it will be useful to analyze the answers of the preferences form and generate personalized recommendations for the user.  
+
+               URL: https://platform.openai.com/docs/overview  
+
+  
+
+Google Books Api: will be useful for detailed information about the books (title, synopsis, author, genre, availability in stores and libraries, among others).   
+
+               URL: https://developers.google.com/books/docs/overview?hl=es-419  
+
+  
+
+Google Translate Widget: will be useful for the user to select the language he/she feels more comfortable with when interacting on the web page.  
+
+              URL: https://cloud.google.com/translate  
+
+ 
+
+OneSignal: will be useful to send notifications to users about new books they may be interested in.  
+
+               URL: https://onesignal.com/ 
+
+ 
+
+##3.2 Functional Functions (Task Performed from before)  
+
+##3.3 Usability requirements  
+
+1. The preferences form of the website SHALL be clear, intuitive and free of ambiguities, so that users do not generate any confusion.   
+
+2. The website SHALL generate recommendations in less than 5 seconds after submitting the form.  
+
+3. The website COULD show an immediate confirmation when the user performs an action (save a book in favorites, mark it as read, activate notifications, among others).  
+
+4. The website SHALL have consistent buttons, colors and sizes to ensure a uniform visual format.  
+
+5. The website SHOULD automatically save the preferences form data if the user closes it before completing it, avoiding the loss of information.  
+
+ 
+
+##3.4 Performance Requirements  
+
+1. The website SHOULD be available at least 98% of the time during the user's  user interaction with the platform.  
+
+2. The website SHALL update the interface in less than 1.5 seconds when the user changes the language, ensuring smooth and fast interaction.  
+
+3. The website SHOULD ensure that the AI processes up to 100 recommendation requests per day, without affecting its performance.  
+
+4. The website SHOULD display the recommendation history with up to 80 books stored in less than 2 seconds.  
+
+5. The website SHALL load book cover images in less than 1 second. 
+
+ 
+
+##3.5 Logical database requirements  
+
+1. The database SHALL record user preferences, including favorite genres, favorite authors, books read, and reading length preferences.  
+
+2. The relationship between account and notifications SHALL be 1 to N, allowing an account to receive multiple notifications, but each notification shall belong to only one account.  
+
+3. The database SHOULD allow users' preferences to be updated in real time.  
+
+4. The relationship between form and book recommendations (IA) SHALL be 1 to N, ensuring that a form has multiple recommended books, but each recommendation belongs to only one form.  
+
+5. The database SHOULD avoid duplication of user ratings on the same book. 
+
+ 
+
+##3.6 Design constraints  
+
+ClikcBook is subject to several constraints that influence its development, which are:  
+
+°. The website must be implemented in Django and Bootstrap.  
+
+°. The website must be responsive, providing an optimal user experience.  
+
+°. The computers and technological resources of the project members may limit the processing capacity and network connection.  
+
+°. The web page will show a maximum of 10 books in the automatic recommendations of the AI, protecting the performance of this.  
+
+The preference form shall not exceed 10 questions, in order to avoid overload and provide practicality to the user.  
+
+°. The time and current knowledge of the project members may affect an advanced development in ClickBook. 
+
  
 
  
