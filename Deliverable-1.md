@@ -142,17 +142,17 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
 ClikcBook is subject to several constraints that influence its development, which are:  
 
-°. The website must be implemented in Django and Bootstrap.  
+° The website must be implemented in Django and Bootstrap.  
 
-°. The website must be responsive, providing an optimal user experience.  
+° The website must be responsive, providing an optimal user experience.  
 
-°. The computers and technological resources of the project members may limit the processing capacity and network connection.  
+° The computers and technological resources of the project members may limit the processing capacity and network connection.  
 
-°. The web page will show a maximum of 10 books in the automatic recommendations of the AI, protecting the performance of this.  
+° The web page will show a maximum of 10 books in the automatic recommendations of the AI, protecting the performance of this.  
 
-The preference form shall not exceed 10 questions, in order to avoid overload and provide practicality to the user.  
+° The preference form shall not exceed 10 questions, in order to avoid overload and provide practicality to the user.  
 
-°. The time and current knowledge of the project members may affect an advanced development in ClickBook. 
+° The time and current knowledge of the project members may affect an advanced development in ClickBook. 
 
  
 
