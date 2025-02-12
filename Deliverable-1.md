@@ -62,7 +62,7 @@ AI Artificial Intelligent
 
 #3. Specific requirements  
 
-##3.1 External interfaces  
+## 3.1 External interfaces  
 
   
 
@@ -94,9 +94,9 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
  
 
-##3.2 Functional Functions (Task Performed from before)  
+## 3.2 Functional Functions (Task Performed from before)  
 
-##3.3 Usability requirements  
+## 3.3 Usability requirements  
 
 1. The preferences form of the website SHALL be clear, intuitive and free of ambiguities, so that users do not generate any confusion.   
 
@@ -110,7 +110,7 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
  
 
-##3.4 Performance Requirements  
+## 3.4 Performance Requirements  
 
 1. The website SHOULD be available at least 98% of the time during the user's  user interaction with the platform.  
 
@@ -124,7 +124,7 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
  
 
-##3.5 Logical database requirements  
+## 3.5 Logical database requirements  
 
 1. The database SHALL record user preferences, including favorite genres, favorite authors, books read, and reading length preferences.  
 
@@ -138,7 +138,7 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
  
 
-##3.6 Design constraints  
+## 3.6 Design constraints  
 
 ClikcBook is subject to several constraints that influence its development, which are:  
 
