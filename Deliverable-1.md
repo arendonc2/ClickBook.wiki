@@ -22,13 +22,13 @@ ClickBook sets off these products to establish the goal of a website that it can
 
   
 
-# 1.3.1. Product Perspective 
+## 1.3.1. Product Perspective 
 
 ClickBook is an independent system. It will be design to give customized recommendations about the books to users, it is based in their preferences. It is not part of a big system, in the future it could be integrated with platforms such as Google reads, Amazon Book or Google Books. 
 
   
 
-# 1.3.2. Product Functions 
+## 1.3.2. Product Functions 
 
 The main functions of ClickBook are: 
 
@@ -46,7 +46,7 @@ Based in the form by Artificial Intelligent
 
 Our intended group of users are people who are looking for improve their experience with the reading. Those people consider the web platform as an opportunity to find quickly recommendations. But they need the customized attendance too. That needing can be delivered by an IA  
 
-# 1.3.4.   Limitations 
+## 1.3.4.   Limitations 
 
   
 
