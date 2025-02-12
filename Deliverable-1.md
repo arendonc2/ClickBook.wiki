@@ -60,7 +60,7 @@ ClickBook don’t require special hardware, just an update browser
 
 AI Artificial Intelligent 
 
-#3. Specific requirements  
+# 3. Specific requirements  
 
 ## 3.1 External interfaces  
 
