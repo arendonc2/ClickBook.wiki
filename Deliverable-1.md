@@ -42,7 +42,7 @@ Recommendations
 
 Based in the form by Artificial Intelligent 
 
-# 1.3.3. User characteristics 
+## 1.3.3. User characteristics 
 
 Our intended group of users are people who are looking for improve their experience with the reading. Those people consider the web platform as an opportunity to find quickly recommendations. But they need the customized attendance too. That needing can be delivered by an IA  
 
