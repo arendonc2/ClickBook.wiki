@@ -56,13 +56,13 @@ ClickBook don’t require special hardware, just an update browser
 
 98% availability 
 
-## 1.4.      Definitions 
+## 1.4 Definitions
 
-1. [Django Documentation – Web developing framework](https://docs.djangoproject.com/en/stable/)
 
-2. [Bootstrap Framework Documentation – Desing system.](https://getbootstrap.com/docs/)
 
-3. [AI – Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
+# 2. References
+
+1. [AI – Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
 
 # 3. Specific requirements  
 
