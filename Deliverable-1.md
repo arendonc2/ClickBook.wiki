@@ -100,10 +100,10 @@ OneSignal: will be useful to send notifications to users about new books they ma
  
 
 ## 3.2 Functional Requirements
-     **RF1** : ClickBook should register the user using data such as e-mail address, username and password
+  **RF1** : ClickBook should register the user using data such as e-mail address, username and password
 Validation: Registered user.
 
-     **RF2** : If the user has registered, then ClickBooks should provide the user with the ability to log in with email and password
+  **RF2** : If the user has registered, then ClickBooks should provide the user with the ability to log in with email and password
 Validation: Login successful.
 
   **RF3** : If the user forgets his password, then the system should allow to recover the password via e-mail
