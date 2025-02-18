@@ -46,7 +46,7 @@
 
 
 ### 3. Were there any obstacles along the way?
-- To adapat my ideas in a possible project
+- To adapt my ideas in a possible project
 </details>
 
 <details open>
@@ -54,13 +54,14 @@
 <br>
 
 ### 1. What did you do last week?
+- The last week started to learn how works Django with some videos or AI's
 
 
 ### 2. What are you going to do this week?
-
+- Learn some aesthetic things of html for this project
 
 ### 3. Were there any obstacles along the way?
-
+- Know what i needed to do at the start for this project
 
 </details>
 
