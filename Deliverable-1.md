@@ -106,7 +106,7 @@ Validation: Registered user.
 2. If the user has registered, then ClickBooks should provide the user with the ability to log in with email and password
 Validation: Login successful.
 
-3.If the user forgets his password, then the system should allow to recover the password via e-mail
+3. If the user forgets his password, then the system should allow to recover the password via e-mail
 Validation: Recovered mail.
 
 4. While a user is in the preferences form the system shall allow them to select one or more genres of their interest
@@ -118,13 +118,13 @@ Validation: Saved authors.
 6. While a user is in the preferences form the system shall allow them to indicate whether they prefer short or long reading
 Validation: Saved text extension preference.
 
-7.While a user is in the preferences form the system shall allow them to enter which books they have previously enjoyed within the selected genres
+7. While a user is in the preferences form the system shall allow them to enter which books they have previously enjoyed within the selected genres
 Validation: Previously read books saved.
 
 8. While a user is in the preferences form the system shall allow them to indicate whether they prefer classic or contemporary narrative
 Validation: Saved narrative style.
 
-9.ClickBook SHALL generate a list of recommendations based on the responses to the preferences form
+9. ClickBook SHALL generate a list of recommendations based on the responses to the preferences form
 Validation: Recommendations generated based on your preferences.
 
 10. The system could display the disponibility of books in near shops
