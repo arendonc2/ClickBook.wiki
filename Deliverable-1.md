@@ -99,7 +99,7 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
  
 
-## 3.2 Functional Functions 
+## 3.2 Functions 
 1. ClickBook should register the user using data such as e-mail address, username and password
 Validation: Registered user.
 
