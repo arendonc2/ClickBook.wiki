@@ -44,7 +44,7 @@ Based in the form by Artificial Intelligent
 
 ## 1.3.3. User characteristics 
 
-Our intended group of users are people who are looking for improve their experience with the reading. Those people consider the web platform as an opportunity to find quickly recommendations. But they need the customized attendance too. That needing can be delivered by an IA  
+Our intended group of users are people who are looking for improve their experience with the reading. Those people consider the web platform as an opportunity to find quickly recommendations. But they need the customized attendance too. That needing can be delivered by an AI  
 
 ## 1.3.4.   Limitations 
 
@@ -58,7 +58,11 @@ ClickBook don’t require special hardware, just an update browser
 
 ## 1.4.      Definitions 
 
-AI Artificial Intelligent 
+1. [Django Documentation – Web developing framework](https://docs.djangoproject.com/en/stable/)
+
+2. [Bootstrap Framework Documentation – Desing system.](https://getbootstrap.com/docs/)
+
+3. [AI – Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
 
 # 3. Specific requirements  
 
