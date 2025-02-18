@@ -15,7 +15,7 @@
    4. [Requiremments](https://eafit.sharepoint.com/:x:/s/ClickBook-P1/EU4C6jg_0OJDu3AkAPKTwgQBGPTho_GqoXDnBP1ZsCAXqA?e=zEPGjt)
    5. [High-level design](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/ERoTSQLen-JBrlRJgqws4poBIuzNjpsYhGcxkwZi8iKEJw?e=7Nin4U)
 
-## 2. Retrospective
+## 2. Weekly meetings
 # Sprint 1
 ## Weekly 1
 
