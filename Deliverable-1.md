@@ -44,13 +44,13 @@ Our intended group of users are people who are looking for improve their experie
 
 ## 1.3.4.   Limitations 
 
-  
+1. We are going to develop in Django. It help us build a data base and with Bootstrap we can develop the front-end
 
-ClickBook must not sell books or to store without the authorizations 
+2. ClickBook must not sell books or to store without the authorizations 
 
-ClickBook don’t require special hardware, just an update browser 
+3. ClickBook don’t require special hardware, just an update browser 
 
-98% availability 
+4. ClickBook will had 98% availability 
 
 ## 1.4 Definitions
 
