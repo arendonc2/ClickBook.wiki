@@ -39,14 +39,14 @@
 <br>
 
 ### 1. What did you do last week?
-
+- The last week i searched for possible projects
 
 ### 2. What are you going to do this week?
-
+- I am going to work in the product vision and the product vision board
 
 
 ### 3. Were there any obstacles along the way?
-
+- To adapat my ideas in a possible project
 </details>
 
 <details open>
@@ -86,13 +86,13 @@
 <br>
 
 ### 1. What did you do last week?
-
+- The last week i worked in teh product vision and the product vision board
 
 ### 2. What are you going to do this week?
-
+- This week i will adjust the requirement ideas to the requirements structure
 
 ### 3. Were there any obstacles along the way?
-
+- When i was helping with the product vision board, i had to agree with my partners.
 
 </details>
 
@@ -133,13 +133,13 @@ There was a bit of trouble with the database connection.
 <br>
 
 ### 1. What did you do last week?
-
+- I adjusted the requirements to the template
 
 ### 2. What are you going to do this week?
-
+- I am going to work in the deliverable 1 and in the website
 
 ### 3.Were there any obstacles along the way?
-
+The template was long, some requirements i didn't know what do whit those? But i searched help in my partners
 
 </details>
 
