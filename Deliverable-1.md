@@ -53,12 +53,17 @@ Our intended group of users are people who are looking for improve their experie
 4. ClickBook will had 98% availability 
 
 ## 1.4 Definitions
-
-
-
+1. Django: A high-level Python web framework that simplifies web development by providing built-in features like authentication, database management, and security.
+2. Bootstrap: A front-end framework that helps developers create responsive and visually appealing websites using pre-designed CSS and JavaScript components.
+3. Database: A structured collection of data that allows efficient storage, retrieval, and management of information, often used in web applications.
+4. User Interface: The visual and interactive elements of a system that allow users to interact with a website or application, including buttons, menus, and forms.
+5. Artificial intellingence AI:The field of computer science that enables machines to simulate human intelligence, including learning, reasoning, problem-solving, and decision-making. AI is used in applications such as chatbots, recommendation systems, and autonomous vehicles.
 # 2. References
 
-1. [AI – Artificial Intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
+1. [AI – Artificial Intelligence](https://www.britannica.com/technology/artificial-intelligence)
+2. [Django](https://docs.djangoproject.com/en/stable/)
+3. [Database](https://www.oracle.com/database/what-is-database/)
+4. [User interface](https://www.techtarget.com/searchapparchitecture/definition/user-interface-UI#:~:text=The%20user%20interface%20(UI)%20is,the%20appearance%20of%20a%20desktop.)
 
 # 3. Specific requirements  
 
