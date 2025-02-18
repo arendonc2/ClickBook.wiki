@@ -5,15 +5,152 @@
 
  
 # Reports
- 
-## 1. Weekly meetings
- 
+  
+## 1. Retrospective
+# Sprint 1
+## Weekly 1
 
- 
-## 2. Retrospective
+<details open>
+<summary>Isabela Acosta Pareja</summary>
+<br>
+
+### 1. What did you do last week?
+- The first week I researched information about the project options, brainstormed ideas to establish the objective of the web page and started to make the product vision board.
+
+### 2. What are you going to do this week?
+- This week I started working on the creation of the 20 requirements according to the structure requested from Excel. 
+
+### 3. Were there any obstacles along the way?
+- It was a bit difficult to determine the project idea and define all its features.
+
+</details>
+
+<details open>
+<summary>Alejandro Rendón</summary>
+<br>
+
+### 1. What did you do last week?
 
 
-## 3. Activities
+### 2. What are you going to do this week?
+
+
+
+### 3. Were there any obstacles along the way?
+
+</details>
+
+<details open>
+<summary>Juan Sebastián Jácome</summary>
+<br>
+
+### 1. What did you do last week?
+
+
+### 2. What are you going to do this week?
+
+
+### 3. Were there any obstacles along the way?
+
+
+</details>
+
+
+## Weekly 2
+<details open>
+<summary>Isabela Acosta Pareja</summary>
+<br>
+
+### 1. What did you do last week?
+- Last week I was doing the creation of the requirements, eliminating and adding those that were considered pertinent.
+
+### 2. What are you going to do this week?
+- This week I am going to write the requirements in the Backlog and start doing the points of the first deliverable. 
+
+### 3. Were there any obstacles along the way?
+- I had some difficulty in defining the technological integrations to be used in the website.
+
+</details>
+
+<details open>
+<summary>Alejandro Rendón</summary>
+<br>
+
+### 1. What did you do last week?
+
+
+### 2. What are you going to do this week?
+
+
+### 3. Were there any obstacles along the way?
+
+
+</details>
+
+<details open>
+<summary>Juan Sebastián Jácome</summary>
+<br>
+
+### 1. What did you do last week?
+
+
+### 2. What are you going to do this week?
+
+
+### 3.Were there any obstacles along the way?
+
+
+</details>
+
+## Weekly 3
+
+<details open>
+<summary>Isabela Acosta Pareja</summary>
+<br>
+
+### 1. What did you do last week?
+Last week I was making progress on delivering and completing my requirements on the website.
+
+### 2. What are you going to do this week?
+This week I am going to do the high level diagram and finish the details of the first deliverable.
+
+### 3. Were there any obstacles along the way?
+There was a bit of trouble with the database connection.
+
+</details>
+
+<details open>
+<summary>Alejandro Rendón</summary>
+<br>
+
+### 1. What did you do last week?
+
+
+### 2. What are you going to do this week?
+
+
+### 3.Were there any obstacles along the way?
+
+
+</details>
+
+<details open>
+<summary>Juan Sebastian Jácome</summary>
+<br>
+
+### 1. What did you do last week?
+
+
+### 2. What are you going to do this week?
+
+
+### 3. Were there any obstacles along the way?
+
+
+</details>
+
+
+## 2. Activities
 
    1. [Product vision](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EQkZgbr66pJArq5k-Hmf2OkB2alsOAAMavEbA8KwRxfvaA?e=u37DRX)
    2. [Product vision board](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUjEkf4-cT9NmX7k_Z-f4rsB6e5KX5EaDoOu7-FM44wazQ?e=RAqIFW)
