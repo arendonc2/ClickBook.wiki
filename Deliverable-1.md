@@ -32,15 +32,11 @@ ClickBook is an independent system. It will be design to give customized recomme
 
 The main functions of ClickBook are: 
 
-Las funciones principales de ClickBook incluyen: 
+1. Intuitive preferences form 
 
-Intuitive preferences form 
+2. Pre-established answers to generate a good prompt 
 
-Pre-established answers to generate a good prompt 
-
-Recommendations 
-
-Based in the form by Artificial Intelligent 
+3. Recommendations based in the form by AI
 
 ## 1.3.3. User characteristics 
 
