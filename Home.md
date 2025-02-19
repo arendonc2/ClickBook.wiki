@@ -157,7 +157,7 @@ The template was long, some requirements i didn't know what do whit those? But i
 - The presentation of the what have we done in the project and make better the recommended books
 
 ### 3. Were there any obstacles along the way?
-- Stress of the presentation mainly for not knowing exactly how it should be
+- Stress of the presentation mainly for not knowing exactly how it should be and save the books recommended similar to saved users
 
 
 </details>
