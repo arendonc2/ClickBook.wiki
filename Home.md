@@ -102,12 +102,14 @@
 <br>
 
 ### 1. What did you do last week?
+- Started to make some requirements mainly some def of pythons
 
 
 ### 2. What are you going to do this week?
-
+- Continue with others requirements and investigate of AI
 
 ### 3.Were there any obstacles along the way?
+-Fully understand the code that recommends the AI
 
 
 </details>
