@@ -151,12 +151,13 @@ The template was long, some requirements i didn't know what do whit those? But i
 <br>
 
 ### 1. What did you do last week?
-
+- Communicate with the team to prepare for the presentation
 
 ### 2. What are you going to do this week?
-
+- The presentation of the what have we done in the project and make better the recommended books
 
 ### 3. Were there any obstacles along the way?
+- Stress of the presentation mainly for not knowing exactly how it should be
 
 
 </details>
