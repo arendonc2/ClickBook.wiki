@@ -101,7 +101,7 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
 ## 3.2 Functional Requirements
 
-**-User Preferences Form**
+**User Preferences Form**
 
 **RF1:** While a user is in the preferences form the system shall allow them to select one or more genres of their interest Validation: Saved genres.
 
@@ -111,31 +111,47 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
 **RF4:** While a user is in the preferences form the system shall allow them to enter which books they have previously enjoyed within the selected genres Validation: Previously read books saved.
 
-RF5 : While a user is in the preferences form the system shall allow them to indicate whether they prefer classic or contemporary narrative Validation: Saved narrative style.
+**RF5:** While a user is in the preferences form the system shall allow them to indicate whether they prefer classic or contemporary narrative Validation: Saved narrative style.
 
-Generation and Visualization of Recommendations
-RF6 : ClickBook SHALL generate a list of recommendations based on the responses to the preferences form Validation: Recommendations generated based on your preferences.
-RF7 : The system shall display basic info about the recommendations Validation: Book information uploaded.
-RF8 : The system could display the disponibility of books in near shops Validation: Book availability shown.
-RF9 : If the user wants new recommendations, then the system shall offer the possibility to answer the form again Validation: New form available.
-RF10 : ClickBook should provide the user with the ability to search for books through a search bar and display relevant information about them Validation: Search performed.
+**Generation and Visualization of Recommendations**
 
-Interaction and Recommendation Management
-RF11 : ClickBook should provide the user with the ability to rate the recommendations received by the IA Validation: Registered valuation.
-RF12 : ClickBook SHOULD provide the user with the ability to write comments and reviews about the books Validacion: Published comment.
-RF13 : ClickBook could provide the user with the ability to save recommended books to a favorites list Validation: Book saved in favorites.
-RF14 : ClickBook could provide the user with the ability to mark recommended books as “to be read” or “read” Validation: Book status updated. 
-RF15 : The system should have a history about the recommendations Validation: History of recommendations shown.
+**RF6:** ClickBook SHALL generate a list of recommendations based on the responses to the preferences form Validation: Recommendations generated based on your preferences.
 
-Configuration and Sharing
-RF16 : ClickBook should provide the user with the ability to enable the activation of notifications about suggested books of interest Validation: Notifications activated.
-RF17 : ClickBook could provide the user the ability to share the list of recommendations via link Validation: Link generated.
-RF18 : If the user is logged in, then ClickBook SHALL provide the ability to select the language in which they wish to navigate the platform Validation: Language changed.
+**RF7:** The system shall display basic info about the recommendations Validation: Book information uploaded.
 
-Authentication and User Management
-RF19 : ClickBook should register the user using data such as e-mail address, username and password Validation: Registered user.
-RF20 : If the user has registered, then ClickBooks should provide the user with the ability to log in with email and password Validation: Login successful.
-RF21 : If the user forgets his password, then the system should allow to recover the password via e-mail Validation: Recovered mail.
+**RF8:** The system could display the disponibility of books in near shops Validation: Book availability shown.
+
+**RF9:** If the user wants new recommendations, then the system shall offer the possibility to answer the form again Validation: New form available.
+
+**RF10:** ClickBook should provide the user with the ability to search for books through a search bar and display relevant information about them Validation: Search performed.
+
+**Interaction and Recommendation Management**
+
+**RF11:** ClickBook should provide the user with the ability to rate the recommendations received by the IA Validation: Registered valuation.
+
+**RF12:** ClickBook SHOULD provide the user with the ability to write comments and reviews about the books Validacion: Published comment.
+
+**RF13:** ClickBook could provide the user with the ability to save recommended books to a favorites list Validation: Book saved in favorites.
+
+**RF14:** ClickBook could provide the user with the ability to mark recommended books as “to be read” or “read” Validation: Book status updated. 
+
+**RF15:** The system should have a history about the recommendations Validation: History of recommendations shown.
+
+**Configuration and Sharing**
+
+**RF16:** ClickBook should provide the user with the ability to enable the activation of notifications about suggested books of interest Validation: Notifications activated.
+
+**RF17:** ClickBook could provide the user the ability to share the list of recommendations via link Validation: Link generated.
+
+**RF18:** If the user is logged in, then ClickBook SHALL provide the ability to select the language in which they wish to navigate the platform Validation: Language changed.
+
+**Authentication and User Management**
+
+**RF19:** ClickBook should register the user using data such as e-mail address, username and password Validation: Registered user.
+
+**RF20:** If the user has registered, then ClickBooks should provide the user with the ability to log in with email and password Validation: Login successful.
+
+**RF21:** If the user forgets his password, then the system should allow to recover the password via e-mail Validation: Recovered mail.
 
 ## 3.3 Usability requirements  
 
