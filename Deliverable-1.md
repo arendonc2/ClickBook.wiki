@@ -101,11 +101,16 @@ OneSignal: will be useful to send notifications to users about new books they ma
 
 ## 3.2 Functional Requirements
 
-## User Preferences Form
+**-User Preferences Form**
+
 **RF1:** While a user is in the preferences form the system shall allow them to select one or more genres of their interest Validation: Saved genres.
+
 **RF2:** While a user is in the preferences form the system shall allow them to type in the authors they would like to read Validation: Saved authors.
+
 **RF3:** While a user is in the preferences form the system shall allow them to indicate whether they prefer short or long reading Validation: Saved text extension preference.
+
 **RF4:** While a user is in the preferences form the system shall allow them to enter which books they have previously enjoyed within the selected genres Validation: Previously read books saved.
+
 RF5 : While a user is in the preferences form the system shall allow them to indicate whether they prefer classic or contemporary narrative Validation: Saved narrative style.
 
 Generation and Visualization of Recommendations
