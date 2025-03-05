@@ -9,4 +9,5 @@ We should continue to modify the prioritization of requirements and we should im
 We should start looking for a database that has a wide variety and quantity of books for a useful and efficient search. 
 
 **What should we stop doing (problems and bottlenecks)?**
+
 We must improve coordination and make sure we communicate any changes to keep the team aligned.
