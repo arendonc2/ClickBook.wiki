@@ -16,7 +16,7 @@
    5. [High-level design](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/ERoTSQLen-JBrlRJgqws4poBIuzNjpsYhGcxkwZi8iKEJw?e=7Nin4U)
 
 ## 2. Weekly meetings
-[Sprint 1](https://github.com/arendonc2/ClickBook.wiki.git) 
+[Sprint 1](https://github.com/arendonc2/ClickBook/wiki/Sprint-1) 
 
 
 # Sprint 1
