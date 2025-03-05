@@ -1,4 +1,3 @@
-# Sprint 1
 ## Weekly 1
 
 <details open>
