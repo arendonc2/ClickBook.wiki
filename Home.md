@@ -17,3 +17,5 @@
 
 ## 2. Weekly meetings
 [Sprint 1](https://github.com/arendonc2/ClickBook/wiki/Sprint-1) 
+
+## 3. Retrospective
