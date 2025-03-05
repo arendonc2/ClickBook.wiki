@@ -1,4 +1,3 @@
-## 2. Weekly meetings
 # Sprint 1
 ## Weekly 1
 
