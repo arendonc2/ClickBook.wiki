@@ -13,3 +13,7 @@
 * [Mockups](https://www.figma.com/proto/ar6BRWoLBAAaI1VPwFOAAX/Mockup?node-id=2078-1533&t=ouYDkOvJyeOJAk28-1)
 
 # 3.  Repository 
+* Link: https://github.com/arendonc2/ClickBook.git
+
+# 4. Video
+ * Link: 
