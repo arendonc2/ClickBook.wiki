@@ -4,7 +4,7 @@
 [Deployment Diagram](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUEAzJhquBtEuK_bfvOCvKkBHO5VYkpHVCHx_HdONTx-vA?e=IPxnVZ)
 
 ## 1.2    Component Diagram 
-[Component Diagram](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EQNXi_QyF9dGjAPdFNWcXGIBzE1VobpiJ6hdDRufDtS1VQ?e=tBkZYU)
+[Component Diagram](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EVnEo-M4nBhDrwiEU4YNL34B8hZ3fGsKMgv24Zxss2qfAA?e=hC9rTa)
 
 ## 1.3    Data Model
 [Data Model](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EQNXi_QyF9dGjAPdFNWcXGIBzE1VobpiJ6hdDRufDtS1VQ?e=tBkZYU)
