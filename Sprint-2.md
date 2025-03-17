@@ -5,7 +5,7 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+-
 
 ### 2. What are you going to do this week?
 - 
@@ -20,14 +20,14 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- I did the elevator pitch of the deliverable 1
 
 ### 2. What are you going to do this week?
--
+- I am going to check the corrections of the professor and to prepare the next homeworks
 
 
 ### 3. Were there any obstacles along the way?
-- 
+- To think in a good idea for the elevator pitch was complicated
 </details>
 
 <details open>
@@ -68,13 +68,13 @@
 <br>
 
 ### 1. What did you do last week?
--
+- I did a homeworks list
 
 ### 2. What are you going to do this week?
--
+- I am going to do the requirements of the recommendations form
 
 ### 3. Were there any obstacles along the way?
-- 
+- To acord how we are going to edit the website with my partners was complicated
 
 </details>
 
