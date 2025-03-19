@@ -1,4 +1,4 @@
-## Weekly 5
+## Weekly 6
 
 <details open>
 <summary>Isabela Acosta Pareja</summary>
@@ -45,7 +45,7 @@
 </details>
 
 
-## Weekly 6
+## Weekly 7
 <details open>
 <summary>Isabela Acosta Pareja</summary>
 <br>
