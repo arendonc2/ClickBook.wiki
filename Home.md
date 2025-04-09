@@ -15,6 +15,7 @@
    3. [Domain model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/EapHaf7AoipOnsrqvdX-1vwBPwwEFj6xYiDKEe_humdNsQ?e=aB6MAw)
    4. [Requiremments](https://eafit.sharepoint.com/:x:/s/ClickBook-P1/EU_0XhXqo6BHmVIlmH6g7zQB_jZCF6S5mWeV5pEMUJvqTw?e=Lb2CLl)
    5. [High-level design](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/ERoTSQLen-JBrlRJgqws4poBIuzNjpsYhGcxkwZi8iKEJw?e=7Nin4U)
+   6. [Brand identity](https://github.com/arendonc2/ClickBook/wiki/Brand-identity)
 
 ## 2. Weekly meetings
 1. [Sprint 1](https://github.com/arendonc2/ClickBook/wiki/Sprint-1)
