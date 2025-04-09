@@ -10,7 +10,7 @@
 
 ## 1. Activities
 
-   1. [Product vision](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EQkZgbr66pJArq5k-Hmf2OkB2alsOAAMavEbA8KwRxfvaA?e=u37DRX)
+   1. [Product vision](https://github.com/arendonc2/ClickBook/wiki/Product-vision)
    2. [Product vision board](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUjEkf4-cT9NmX7k_Z-f4rsB6e5KX5EaDoOu7-FM44wazQ?e=RAqIFW)
    3. [Domain model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/EapHaf7AoipOnsrqvdX-1vwBPwwEFj6xYiDKEe_humdNsQ?e=aB6MAw)
    4. [Requiremments](https://eafit.sharepoint.com/:x:/s/ClickBook-P1/EU_0XhXqo6BHmVIlmH6g7zQB_jZCF6S5mWeV5pEMUJvqTw?e=Lb2CLl)
