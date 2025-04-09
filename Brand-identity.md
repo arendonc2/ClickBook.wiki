@@ -10,4 +10,4 @@ Our goal is for anyone interested in reading—regardless of their experience or
 
 # Logo
 
-![ClicBook logo]("https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=drive_link")
+![ClicBook logo]("https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing")
