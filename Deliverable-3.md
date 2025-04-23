@@ -15,11 +15,15 @@
 **El logo de ClickBook utiliza:**
 
 **Fondo verde grisáceo(#B5B295):** Evoca calma, equilibrio y reflexión, ideal para un espacio vinculado al conocimiento y la introspección.
+
 **Textos en negro (#1A1A1A):** Aporta seriedad, elegancia y profesionalismo, reforzando la identidad de una marca confiable y de calidad.
+
 **Botones en naranja terracota (#C26A29):** Añade calidez, creatividad y una sensación artesanal, invitando a la exploración y conexión personal con la lectura.
+
 **Páginas en beige claro(#F1E7D2):** Remite a lo clásico y literario, transmitiendo sabiduría, tradición y una atmósfera nostálgica asociada a los libros físicos.
 
 **Evidencias:**
+
 [Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/ERu1YBmUtJ9DuZPdUQcuMUEBlDLGBsxE9oIavUnwEQ5_PQ?e=F3vhEr)
 
 [Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EZhOFeUNiDBCgcPkV8awqfkBy3Agxd21HLSXsMtIYmeE8A?e=oOu1YO)
