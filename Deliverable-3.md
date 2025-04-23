@@ -40,11 +40,13 @@ Link: https://youtu.be/I3jQeQpFOS0?feature=shared
 Backlog link : https://github.com/users/arendonc2/projects/3
 
 **ID:** RF1
+
 **Requirement:** While a user is in the preferences form, the system shall allow them to select one or more genres of their interest.
 
 **Validation:** There is a button that when the user clicks on it, it appears all the genres saved to select.
 
 **Tasks:**
+
 1.Implement genre selection button.
 
 2.Connect genres list with backend to fetch saved genres.
@@ -58,9 +60,10 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **ID:** RF2
 **Requirement:** While a user is in the preferences form, the system shall allow them to type in the authors they would like to read.
 
-**Validation:**There is a search box where the user can write the name of the author.
+**Validation:** There is a search box where the user can write the name of the author.
 
 **Tasks:**
+
 1.Create search box for authors.
 
 2.Integrate backend API to fetch author suggestions.
