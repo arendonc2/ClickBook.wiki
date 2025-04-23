@@ -18,7 +18,4 @@ Link: https://github.com/arendonc2/ClickBook.git
 # 4. Video
 Link: https://youtu.be/I3jQeQpFOS0?feature=shared
 
-# 5. Project management
-
-## 5 .1. Backlog
 
