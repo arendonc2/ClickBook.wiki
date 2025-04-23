@@ -3,7 +3,7 @@
 # Deliverables
 1. [Deliverable 1](https://github.com/arendonc2/ClickBook/wiki/Deliverable-1) 
 2. [Deliverable 2](https://github.com/arendonc2/ClickBook/wiki/Deliverable-2)
-
+3. [Deliverable 3](https://github.com/arendonc2/ClickBook/wiki/Deliverable-3)
  
 # Reports
 
