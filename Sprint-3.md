@@ -20,13 +20,13 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- Last week i prepared a part of our presentation of the project and i finished parts of the deliverable 2
 
 ### 2. What are you going to do this week?
--
+- This week i am going to finish the AI workshop and i will plan what can we aply to our project
 
 ### 3. Were there any obstacles along the way?
-- 
+- I was careful with the workshop and it did that sometimes i was slow with the progress
 </details>
 
 <details open>
@@ -67,13 +67,13 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- I did the workshop 3
 
 ### 2. What are you going to do this week?
--
+- We will have a meeting with the professor and we are going to define how we can continue with the project and how we can apply the AI
 
 ### 3. Were there any obstacles along the way?
-- 
+- To understand the recommendation of the professor when he recommend to use a python library that i did not know
 
 </details>
 
@@ -115,13 +115,13 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- I investigated about the python library that the professor recommend 
 
 ### 2. What are you going to do this week?
--
+- I am going to define some parts of our brand identity
 
 ### 3. Were there any obstacles along the way?
-- 
+- I don't know about desing or color theory. So, I started slow because sometimes I did not like or I did not understand why should i use a color or a logo
 </details>
 
 <details open>
