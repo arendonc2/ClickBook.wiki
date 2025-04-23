@@ -32,7 +32,7 @@
 Link: https://github.com/arendonc2/ClickBook.git
 
 # 4. Video
-Link: https://youtu.be/I3jQeQpFOS0?feature=shared
+Link: https://youtu.be/v9d2TJzqqzk?feature=shared
 
 # 5. Project management
 
