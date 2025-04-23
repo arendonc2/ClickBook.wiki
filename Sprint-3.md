@@ -82,13 +82,13 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- Ended the last things to do for the workshop 3
 
 ### 2. What are you going to do this week?
--
+- Think about what to do for the next elevator pitch, because the next one is my turn, and try to follow the tables of each app
 
 ### 3.Were there any obstacles along the way?
-- 
+- Some minors mistakes in the code, the principal problem is find the mistake which didnt let the code run
 
 
 </details>
@@ -129,12 +129,12 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- I got an idea of how to do the pitch and started a code to test how would be to help if a book is available
 
 ### 2. What are you going to do this week?
-- 
+- Just continue a little of the code a available books and favorite books
 
 ### 3. Were there any obstacles along the way?
-- 
+- The creativite to make a pitch that could work and also to know how would be possible to know the disponibility of a book o at least help to find a book 
 
 </details>
