@@ -39,7 +39,7 @@ Link: https://youtu.be/I3jQeQpFOS0?feature=shared
 ## 5 .1. Backlog
 Backlog link : https://github.com/users/arendonc2/projects/3
 
-**ID:** RF1
+**ID:RF1**
 
 **Requirement:** While a user is in the preferences form, the system shall allow them to select one or more genres of their interest.
 
@@ -57,7 +57,8 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 
 **Responsible:** Alejandro Rendón
 
-**ID:** RF2
+**ID:RF2 **
+
 **Requirement:** While a user is in the preferences form, the system shall allow them to type in the authors they would like to read.
 
 **Validation:** There is a search box where the user can write the name of the author.
@@ -74,15 +75,23 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 
 **Responsible:** Alejandro Rendón
 
-ID: RF3
-Requirement: While a user is in the preferences form, the system shall allow them to indicate whether they prefer short or long reading.
-Validation: A button that opens a select menu with different options of the extension of the book.
-Tasks:
-1.	Design a dropdown for reading preference (short/medium/long).
-2.	Link the dropdown options to user preferences.
-3.	Conduct user testing to ensure the preference is saved correctly.
-Completed: Yes
-Responsible: Juan Sebastián 
+**ID:RF3**
+
+**Requirement:** While a user is in the preferences form, the system shall allow them to indicate whether they prefer short or long reading.
+
+**Validation:** A button that opens a select menu with different options of the extension of the book.
+
+**Tasks:**
+
+1.Design a dropdown for reading preference (short/medium/long).
+
+2.Link the dropdown options to user preferences.
+
+3.Conduct user testing to ensure the preference is saved correctly.
+
+**Completed:** Yes
+
+**Responsible:** Juan Sebastián 
 
 
 
