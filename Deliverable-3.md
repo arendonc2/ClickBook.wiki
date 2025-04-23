@@ -251,7 +251,7 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **Responsible:** Isabela Acosta  
 
 ## 5 .2. Weekly meetings
-
+[Sprint 3](https://github.com/arendonc2/ClickBook/wiki/Sprint-3)
 
 
 
