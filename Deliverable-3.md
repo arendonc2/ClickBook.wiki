@@ -37,4 +37,4 @@ Link: https://youtu.be/I3jQeQpFOS0?feature=shared
 # 5. Project management
 
 ## 5 .1. Backlog
-Backlog link : https://github.com/users/arendonc2/projects/3)
+Backlog link : https://github.com/users/arendonc2/projects/3
