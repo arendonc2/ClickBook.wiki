@@ -250,6 +250,8 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **Completed:** No  
 **Responsible:** Isabela Acosta  
 
+## 5 .2. Weekly meetings
+
 
 
 
