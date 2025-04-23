@@ -10,6 +10,8 @@
 [Data Model](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EdbiS-fB4D9Mho4r3--r8W4BNSGE5gzwidJEbaPpOt3aCw?e=0biGnh)
 
 # 2.    Corporate image
+**Logo:**
+
 [ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
 
 **El logo de ClickBook utiliza:**
