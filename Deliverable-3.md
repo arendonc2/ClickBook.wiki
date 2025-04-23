@@ -44,9 +44,9 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **Requirement:** While a user is in the preferences form, the system shall allow them to select one or more genres of their interest.  
 **Validation:** There is a button that when the user clicks on it, it appears all the genres saved to select.  
 **Tasks:**  
-1. Implement genre selection button.  
-2. Connect genres list with backend to fetch saved genres.  
-3. Test the genre selection functionality.  
+1.Implement genre selection button.  
+2.Connect genres list with backend to fetch saved genres.  
+3.Test the genre selection functionality.  
 **Completed:** Yes  
 **Responsible:** Alejandro Rendón  
 
