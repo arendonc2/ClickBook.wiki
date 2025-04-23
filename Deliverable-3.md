@@ -45,11 +45,5 @@ Requirement: While a user is in the preferences form, the system shall allow the
 Validation: There is a button that when the user clicks on it, it appears all the genres saved to select.
 Tasks:
 
-Implement genre selection button.
-
-Connect genres list with backend to fetch saved genres.
-
-Test the genre selection functionality.
-Completed: Yes
-Responsible: Alejandro Rendón
+Implement ge
 
