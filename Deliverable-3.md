@@ -14,7 +14,11 @@
 
 [ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
 
-[Interface capture #1]
+[Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/ERu1YBmUtJ9DuZPdUQcuMUEBlDLGBsxE9oIavUnwEQ5_PQ?e=F3vhEr)
+
+[Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EZhOFeUNiDBCgcPkV8awqfkBy3Agxd21HLSXsMtIYmeE8A?e=oOu1YO)
+
+[Interface capture #3](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EZhOFeUNiDBCgcPkV8awqfkBy3Agxd21HLSXsMtIYmeE8A?e=oOu1YO)
 
 # 3.  Repository 
 Link: https://github.com/arendonc2/ClickBook.git
