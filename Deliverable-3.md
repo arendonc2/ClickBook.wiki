@@ -38,3 +38,18 @@ Link: https://youtu.be/I3jQeQpFOS0?feature=shared
 
 ## 5 .1. Backlog
 Backlog link : https://github.com/users/arendonc2/projects/3
+
+
+ID: RF1
+Requirement: While a user is in the preferences form, the system shall allow them to select one or more genres of their interest.
+Validation: There is a button that when the user clicks on it, it appears all the genres saved to select.
+Tasks:
+
+Implement genre selection button.
+
+Connect genres list with backend to fetch saved genres.
+
+Test the genre selection functionality.
+Completed: Yes
+Responsible: Alejandro Rendón
+
