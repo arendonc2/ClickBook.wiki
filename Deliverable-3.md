@@ -9,7 +9,7 @@
 ## 1.3    Data Model
 [Data Model](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EdbiS-fB4D9Mho4r3--r8W4BNSGE5gzwidJEbaPpOt3aCw?e=0biGnh)
 
-# 2.   Mockups
+# 2.    Corporate image
 [Mockups](https://www.figma.com/proto/ar6BRWoLBAAaI1VPwFOAAX/Mockup?node-id=2078-1533&t=ouYDkOvJyeOJAk28-1)
 
 # 3.  Repository 
