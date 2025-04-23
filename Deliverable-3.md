@@ -10,10 +10,6 @@
 [Data Model](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EdbiS-fB4D9Mho4r3--r8W4BNSGE5gzwidJEbaPpOt3aCw?e=0biGnh)
 
 # 2.    Corporate image
-**Logo**
-
-[ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
-
 **El logo de ClickBook utiliza:**
 
 **Fondo verde grisáceo(#B5B295):** Evoca calma, equilibrio y reflexión, ideal para un espacio vinculado al conocimiento y la introspección.
@@ -24,7 +20,7 @@
 
 **Páginas en beige claro(#F1E7D2):** Remite a lo clásico y literario, transmitiendo sabiduría, tradición y una atmósfera nostálgica asociada a los libros físicos.
 
-**Evidencias**
+[ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
 
 [Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/ERu1YBmUtJ9DuZPdUQcuMUEBlDLGBsxE9oIavUnwEQ5_PQ?e=F3vhEr)
 
