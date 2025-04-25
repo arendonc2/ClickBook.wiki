@@ -22,11 +22,9 @@
 
 [ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
 
-[Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/ERu1YBmUtJ9DuZPdUQcuMUEBlDLGBsxE9oIavUnwEQ5_PQ?e=F3vhEr)
+[Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EQ96V3zHvDhDrmsMCu_Nh6wBJVEiGklaIKni3alWWTQzYQ?e=07qAOf)
 
-[Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EfcJaa8o78pBr9_HY3z94XABRAyronbJk5z0tDbQiD5X2A?e=WdrGD9)
-
-[Interface capture #3](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/Eb8tVP6sZTJDuHK3V3qiLNoBqiEDyrxOgxxYAF4Ivm4erQ?e=m9NDPk)
+[Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EfSbS0H1ztdDlCORf87nn_cBNa-uulpQ9FMEdM2Q3goXrQ?e=dNUAVK)
 
 # 3.  Repository 
 Link: https://github.com/arendonc2/ClickBook.git
