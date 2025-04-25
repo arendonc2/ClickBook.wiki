@@ -10,7 +10,7 @@
 [Data Model](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EdbiS-fB4D9Mho4r3--r8W4BNSGE5gzwidJEbaPpOt3aCw?e=0biGnh)
 
 # 2.    Corporate image
-**El logo de ClickBook utiliza:**
+**ClickBook utiliza:**
 
 **Fondo verde grisáceo(#B5B295):** Evoca calma, equilibrio y reflexión, ideal para un espacio vinculado al conocimiento y la introspección.
 
@@ -26,7 +26,7 @@
 
 [Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EZhOFeUNiDBCgcPkV8awqfkBy3Agxd21HLSXsMtIYmeE8A?e=oOu1YO)
 
-[Interface capture #3](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EZhOFeUNiDBCgcPkV8awqfkBy3Agxd21HLSXsMtIYmeE8A?e=oOu1YO)
+[Interface capture #3](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/Eb8tVP6sZTJDuHK3V3qiLNoBqiEDyrxOgxxYAF4Ivm4erQ?e=m9NDPk)
 
 # 3.  Repository 
 Link: https://github.com/arendonc2/ClickBook.git
