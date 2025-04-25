@@ -24,7 +24,7 @@
 
 [Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/ERu1YBmUtJ9DuZPdUQcuMUEBlDLGBsxE9oIavUnwEQ5_PQ?e=F3vhEr)
 
-[Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EZhOFeUNiDBCgcPkV8awqfkBy3Agxd21HLSXsMtIYmeE8A?e=oOu1YO)
+[Interface capture #2](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EfcJaa8o78pBr9_HY3z94XABRAyronbJk5z0tDbQiD5X2A?e=WdrGD9)
 
 [Interface capture #3](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/Eb8tVP6sZTJDuHK3V3qiLNoBqiEDyrxOgxxYAF4Ivm4erQ?e=m9NDPk)
 
