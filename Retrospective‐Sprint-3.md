@@ -2,7 +2,7 @@
 
 During this sprint, we focus on presenting the progress in the implementation of artificial intelligence within the project. We show how AI has been integrated into key functionalities, explaining the development process and the results obtained so far.
 
-**(Best practices)**
+**What should we continue to do (best practices)?**
 
 It is important to continue working on the two requirements that were left in process during this sprint: the history of recommendations and the availability of books. Improving them will allow us to move towards a more complete and functional solution.
 
