@@ -7,7 +7,7 @@
 [Component Diagram](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EVnEo-M4nBhDrwiEU4YNL34B8hZ3fGsKMgv24Zxss2qfAA?e=hC9rTa)
 
 ## 1.3    Data Model
-[Data Model](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EdbiS-fB4D9Mho4r3--r8W4BNSGE5gzwidJEbaPpOt3aCw?e=0biGnh)
+[Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/Ed64uy2Ge-JGtJC1UViYB74BtI51pCFYcnwhBcrVNFeWQA?e=TMcb2W)
 
 # 2.    Corporate image
 **ClickBook utiliza:**
