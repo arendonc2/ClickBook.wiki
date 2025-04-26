@@ -7,7 +7,7 @@
 [Component Diagram](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EVnEo-M4nBhDrwiEU4YNL34B8hZ3fGsKMgv24Zxss2qfAA?e=hC9rTa)
 
 ## 1.3    Data Model
-[Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/Ed64uy2Ge-JGtJC1UViYB74BtI51pCFYcnwhBcrVNFeWQA?e=TMcb2W)
+[Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/EZP9EWlHF0FPvq6pNFkjwBEBVhx4Ly4rzlsjPmPnOdgfjQ?e=NRbowL)
 
 # 2.    Corporate image
 **ClickBook utiliza:**
@@ -21,6 +21,8 @@
 **Páginas en beige claro(#F1E7D2):** Remite a lo clásico y literario, transmitiendo sabiduría, tradición y una atmósfera nostálgica asociada a los libros físicos.
 
 [ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
+
+Slogan: "For every curious mind, we find a story waiting to be read."
 
 [Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EQ96V3zHvDhDrmsMCu_Nh6wBJVEiGklaIKni3alWWTQzYQ?e=07qAOf)
 
