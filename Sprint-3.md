@@ -34,13 +34,13 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- Last week we participated in the official presentation of Sprint 2, where we showed the progress of the project and the components we have worked on. 
 
 ### 2. What are you going to do this week?
-- 
+- During this week I will focus on developing Workshop 3, paying special attention to the technical requirements it raises. 
 
 ### 3. Were there any obstacles along the way?
-- 
+- Yes, initially I had some difficulties to fully understand Workshop 3, as it contains several technical details that require careful reading and detailed analysis. However, as I progressed through the material, I gained a better understanding of the approach required for its development.
 
 </details>
 
