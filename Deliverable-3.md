@@ -22,7 +22,7 @@
 
 [ClickBook logo](https://drive.google.com/file/d/1yKTgo7zi0jlIMNQ4UT4XDrbmkrTOhxsi/view?usp=sharing)
 
-Slogan: "For every curious mind, we find a story waiting to be read."
+**Slogan:** "For every curious mind, we find a story waiting to be read."
 
 [Interface capture #1](https://eafit.sharepoint.com/:i:/s/ClickBook-P1/EQ96V3zHvDhDrmsMCu_Nh6wBJVEiGklaIKni3alWWTQzYQ?e=07qAOf)
 
