@@ -15,7 +15,7 @@
 | RF11 | ClickBook should provide the user with the ability to rate the recommendations received by the IA. | Sí | 3 |
 | RF12 | ClickBook SHOULD provide the user with the ability to write comments and reviews about the books. | Sí | 3 |
 | RF13 | ClickBook could provide the user with the ability to save recommended books to a favorites list. | Sí | 3 |
-| RF14 | ClickBook could provide the user with the ability to mark recommended books as “to be read” or “read”. | Sí | 4 |
+| RF14 | ClickBook could provide the user with the ability to mark recommended books as “to be read” , "reading" , “read”. | Sí | 4 |
 | RF15 | The system should have a history about the recommendations. | Sí | 4 |
 | RF16 | ClickBook should provide the user with the ability to enable the activation of notifications about suggested books of interest. | No | FALTA  |
 | RF17 | ClickBook could provide the user the ability to share the list of recommendations via link. | Sí | 4 |
