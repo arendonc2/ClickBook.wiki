@@ -173,7 +173,6 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **ID: RF14**  
 **Requirement:** ClickBook could provide the user with the ability to mark recommended books as “to be read” , "reading" , “read”.  
 **Validation:** In the book information there is a drop-down with the options mentioned above. These books are on the home page. 
-
 **Tasks:**  
 1.Implement a dropdown to mark books as "to be read" or "read."  
 2.Display the book status on the homepage.  
