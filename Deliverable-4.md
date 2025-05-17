@@ -27,11 +27,11 @@
 
 # 2.    System design 
 
-## 2.1.   Deployment Diagram
-[Deployment Diagram](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUEAzJhquBtEuK_bfvOCvKkBHO5VYkpHVCHx_HdONTx-vA?e=IPxnVZ)
+## 2.1.   Deployment View
+[Deployment View](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUEAzJhquBtEuK_bfvOCvKkBHO5VYkpHVCHx_HdONTx-vA?e=IPxnVZ)
 
-## 2.2    Component Diagram 
-[Component Diagram](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EVnEo-M4nBhDrwiEU4YNL34B8hZ3fGsKMgv24Zxss2qfAA?e=hC9rTa)
+## 2.2    Component View
+[Component View](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EVnEo-M4nBhDrwiEU4YNL34B8hZ3fGsKMgv24Zxss2qfAA?e=hC9rTa)
 
 ## 2.3    Data Model
 [Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/EZP9EWlHF0FPvq6pNFkjwBEBVhx4Ly4rzlsjPmPnOdgfjQ?e=NRbowL)
