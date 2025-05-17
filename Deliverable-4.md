@@ -36,10 +36,16 @@
 ## 2.3    Data Model
 [Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/Ee100J0hs-FMo5ocYNaktLABMDKHgWQBV4clueUFFGq2dQ?e=wjZwII)
 
-# 3.    Usability analysis
+# 3.    Usability analysis FALTA
 
-# 4.    Repository
 
-# 5.    Video
+# 4.    Repository FALTA
+
+Repository link: https://github.com/arendonc2/ClickBook.git
+
+Website link: 
+
+# 5.    Video FALTA
+
 
 # 6.    Project Management
