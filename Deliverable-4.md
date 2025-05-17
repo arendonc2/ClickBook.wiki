@@ -19,7 +19,7 @@
 | RF15 | The system should have a history about the recommendations. | Sí | 4 |
 | RF16 | ClickBook should provide the user with the ability to enable the activation of notifications about suggested books of interest. | No | FALTA  |
 | RF17 | ClickBook could provide the user the ability to share the list of recommendations via link. | Sí | 4 |
-| RF18 | If the user is logged in, then ClickBook SHALL provide the ability to select the language in which they wish to navigate the platform. | FALTA |   |
+| RF18 | If the user is logged in, then ClickBook SHALL provide the ability to select the language in which they wish to navigate the platform. | No |  FALTA |
 | RF19 | ClickBook should register the user using data such as e-mail address, username and password. | Sí | 2 |
 | RF20 | If the user has registered, then ClickBooks should provide the user with the ability to log in with email and password. | Sí | 2 |
 | RF21 | If the user forgets his password, then the system should allow to recover the password via e-mail. | No | FALTA  |
