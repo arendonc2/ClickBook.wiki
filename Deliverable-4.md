@@ -1,6 +1,6 @@
 # 1.    Project requirements
 
-| Requisito Identificador | Descripción del requisito | Desarrollado | Sprint |
+| Requirement Identifier | Requirement Description | Developed (Yes / No | Sprint |
 |-------------------------|---------------------------|--------------|--------|
 | RF1  | While a user is in the preferences form the system shall allow them to select one or more genres of their interest. | Sí | 1 |
 | RF2  | While a user is in the preferences form the system shall allow them to type in the authors they would like to read. | Sí | 2 |
