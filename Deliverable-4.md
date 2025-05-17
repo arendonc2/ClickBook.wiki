@@ -25,7 +25,7 @@
 | RF21 | If the user forgets his password, then the system should allow to recover the password via e-mail. | No | FALTA  |
 
 
-# 2.    Architecture & Data 
+# 2.    System design 
 
 ## 2.1.   Deployment Diagram
 [Deployment Diagram](https://eafit-my.sharepoint.com/:i:/g/personal/arendonc2_eafit_edu_co/EUEAzJhquBtEuK_bfvOCvKkBHO5VYkpHVCHx_HdONTx-vA?e=IPxnVZ)
