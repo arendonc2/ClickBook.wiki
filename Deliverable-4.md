@@ -125,7 +125,7 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **Responsible:** Alejandro Rendón  
 
 **ID: RF8**  
-**Requirement:** The system could display the disponibility of books in online or physical stores. 
+**Requirement:** The system could display the disponibility of books in online or physical stores.                                                                        
 **Validation:** The 'Book Availability' tab presents a search bar where the user can enter the title of the book to check its availability.                   
 **Tasks:**  
 1.Integrate the availability of books in nearby shops API.  
