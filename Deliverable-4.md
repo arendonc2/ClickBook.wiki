@@ -34,5 +34,4 @@
 [Component View](https://eafit-my.sharepoint.com/:b:/g/personal/arendonc2_eafit_edu_co/EVnEo-M4nBhDrwiEU4YNL34B8hZ3fGsKMgv24Zxss2qfAA?e=hC9rTa)
 
 ## 2.3    Data Model
-[Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/EZP9EWlHF0FPvq6pNFkjwBEBVhx4Ly4rzlsjPmPnOdgfjQ?e=NRbowL)
-
+[Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/Ee100J0hs-FMo5ocYNaktLABMDKHgWQBV4clueUFFGq2dQ?e=wjZwII)
