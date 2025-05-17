@@ -128,9 +128,9 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **Requirement:** The system could display the disponibility of books in online or physical stores.                                                                        
 **Validation:** The 'Book Availability' tab presents a search bar where the user can enter the title of the book to check its availability.                   
 **Tasks:**  
-1.Integrate the availability of books in nearby shops API.  
-2.Display nearby shop information on the book detail page.  
-3.Test availability information for various books.  
+1.Design the interface “‘Book availability’” including the search bar.                 
+2.Connect to external API to query book availability.      
+3.Show results with store or library information and book format.      
 **Completed:** Yes  
 **Responsible:** Juan Sebastián  
 
