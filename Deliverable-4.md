@@ -9,7 +9,7 @@
 | RF5  | While a user is in the preferences form the system shall allow them to indicate whether they prefer classic or contemporary narrative. | Sí | 2 |
 | RF6  | ClickBook SHALL generate a list of recommendations based on the responses to the preferences form. | Sí | 3 |
 | RF7  | The system shall display basic info about the recommendations. | Sí | 3 |
-| RF8  | The system could display the disponibility of books in near shops. | Sí | 4 |
+| RF8  | The system could display the disponibility of books in online or physical stores. | Sí | 4 |
 | RF9  | If the user wants new recommendations, then the system shall offer the possibility to answer the form again. | Sí | 1 |
 | RF10 | ClickBook should provide the user with the ability to search for books through a search bar and display relevant information about them. | Sí | 2 |
 | RF11 | ClickBook should provide the user with the ability to rate the recommendations received by the IA. | Sí | 3 |
@@ -125,8 +125,8 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 **Responsible:** Alejandro Rendón  
 
 **ID: RF8**  
-**Requirement:** The system could display the availability of books in near shops.  
-**Validation:** At the top right of the web page, there is a button that says “View Nearby Libraries”. It shows a map with nearby libraries.  
+**Requirement:** The system could display the disponibility of books in online or physical stores. 
+**Validation:** The 'Book Availability' tab presents a search bar where the user can enter the title of the book to check its availability.                   
 **Tasks:**  
 1.Integrate the availability of books in nearby shops API.  
 2.Display nearby shop information on the book detail page.  
