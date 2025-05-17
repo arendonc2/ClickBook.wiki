@@ -35,3 +35,11 @@
 
 ## 2.3    Data Model
 [Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/Ee100J0hs-FMo5ocYNaktLABMDKHgWQBV4clueUFFGq2dQ?e=wjZwII)
+
+# 3.    Usability analysis
+
+# 4.    Repository
+
+# 5.    Video
+
+# 6.    Project Management
