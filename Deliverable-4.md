@@ -209,7 +209,7 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 
 **ID: RF15**  
 **Requirement:** The system should have a history of recommendations.  
-**Validation:** A tab called 'Recommendation History' has been added to the user's profile, showing the list of recommended books that have been rated by the user himself.
+**Validation:** A tab called 'Recommendation History' has been added to the user's profile, showing the list of recommended books that have been rated by the user himself.                                                                                                                                                                   
 **Tasks:**  
 1.Create the tab 'History of recommendations' within the user's profile.
 2.Show in this tab the title of the book and the rating given by the user.   
