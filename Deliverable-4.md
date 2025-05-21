@@ -209,12 +209,11 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 
 **ID: RF15**  
 **Requirement:** The system should have a history of recommendations.  
-**Validation:** There should be a tab in the profile called “History of recommendations,” where the recommended books are shown with title, author, genre, synopsis, among others.  
+**Validation:** A tab called 'Recommendation History' has been added to the user's profile, showing the list of recommended books that have been rated by the user himself.
 **Tasks:**  
-1.Create a "History of recommendations" tab in the user profile.  
-2.Store past recommendations in the user’s profile.  
-3.Display book details like title, author, and genre in the history.  
-**Completed:** Sí 
+1.Create the tab 'History of recommendations' within the user's profile.
+2.Show in this tab the title of the book and the rating given by the user.   
+**Completed:** Sí                                                                                                                                                            
 **Responsible:** Alejandro Rendón  
 
 **ID: RF16**  
