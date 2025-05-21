@@ -36,10 +36,20 @@
 ## 2.3    Data Model
 [Data Model](https://eafit.sharepoint.com/:b:/s/ClickBook-P1/Ee100J0hs-FMo5ocYNaktLABMDKHgWQBV4clueUFFGq2dQ?e=wjZwII)
 
-# 3.    Usability analysis FALTA
+# 3.    Usability analysis 
+
+| Comment / Observation                                                  | Possible Improvement Action                                         | Improvement Implementation (Yes / No) |
+|------------------------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------|
+| The navbar has many things, it will be better if it was cleaner       | To do a dropdown menu                                               | No                                     |
+| There are parts where there are language mixes                        | Correct those parts                                                 | Yes                                    |
+| The select language can be used without be register                   | To move the select language form out of the profile                 | Yes                                    |
+| The navbar is messy                                                   | To put more spaces in the navbar                                    | Yes                                    |
+| When page is in a specific language, book’s descriptions are in that language | To store in the database both descriptions, English and Spanish | No                                     |
+| In other websites login and signup buttons are in the right of the navbar | Put those buttons in the right of the navbar                     | Yes                                    |
+| There are endless books on the home of the website                    | Divide the home into different categories                           | No                                     |
 
 
-# 4.    Repository FALTA
+# 4.    Repository 
 
 Repository link: https://github.com/arendonc2/ClickBook.git
 
