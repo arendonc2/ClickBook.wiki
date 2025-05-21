@@ -244,8 +244,8 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 1.Implement a language selector in the user profile settings.  
 2.Save user language preference in the database.  
 3.Ensure the interface updates to the selected language.  
-**Completed:** No  
-**Responsible:** Juan Sebastián  
+**Completed:** Yes  
+**Responsible:** Alejandro Rendón 
 
 **ID: RF19**  
 **Requirement:** ClickBook should register the user using data such as username, and password.  
