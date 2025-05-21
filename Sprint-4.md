@@ -88,7 +88,7 @@
 - The last presentation
 
 ### 3.Were there any obstacles along the way?
--Last project of telematics
+- Last project of telematics for being harder and for that more time in that other project
 
 
 </details>
