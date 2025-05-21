@@ -34,13 +34,13 @@
 <br>
 
 ### 1. What did you do last week?
--  
+-  use the web scrapping for the disponibility of the books
 
 ### 2. What are you going to do this week?
--
+- work in other requirements
 
 ### 3. Were there any obstacles along the way?
-- 
+- make it work with Panamericana, at the end with open library to show the idea
 
 </details>
 
@@ -82,13 +82,13 @@
 <br>
 
 ### 1. What did you do last week?
-- 
+- A requirement of "forgot password" and give the instance a elastic ip
 
 ### 2. What are you going to do this week?
-- 
+- The last presentation
 
 ### 3.Were there any obstacles along the way?
--
+-Last project of telematics
 
 
 </details>
