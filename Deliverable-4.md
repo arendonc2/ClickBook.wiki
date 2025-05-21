@@ -275,7 +275,7 @@ Backlog link : https://github.com/users/arendonc2/projects/3
 2.Implement password recovery process through email.  
 3.Test the password recovery functionality.  
 **Completed:** No  
-**Responsible:** Isabela Acosta  
+**Responsible:** Juan Sebastián  
 
 ## 6 .2. Weekly meetings
 Link : https://github.com/arendonc2/ClickBook/wiki/Sprint-4
