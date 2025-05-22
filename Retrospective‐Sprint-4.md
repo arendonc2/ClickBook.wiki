@@ -1,4 +1,4 @@
-What should we continue to do (best practices)?
+# What should we continue to do (best practices)?
 
 - Keep the code organized and well structured, which facilitates collaborative work and the understanding of the project by new members.
 
